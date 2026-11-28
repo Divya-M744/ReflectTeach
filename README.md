@@ -74,12 +74,5 @@ The project follows a continuous reflective teaching cycle:
 </tr>
 </table>
 
-**Teach → Reflect → Receive Feedback → Plan → Improve → Teach Again**
-
-## 🔷 Purpose
-
-ReflectTeach aims to strengthen reflective practice by helping teachers transform feedback and teaching experiences into meaningful actions for improvement.
-
----
 
 “A work in progress towards strengthening reflective teaching practice.”
