@@ -1,19 +1,4 @@
  ReflectTeach: Constructive Feedback and Reflective Practice
- 
-
-<table>
-<tr>
-<td bgcolor="#EAF2F8">
-
-<h2 align="center">ReflectTeach</h2>
-
-<p align="center"><strong>Reflect • Receive Feedback • Improve</strong></p>
-
-<p align="center">A digital toolkit for constructive feedback and reflective teaching practice.</p>
-
-</td>
-</tr>
-</table>
 
 
 
