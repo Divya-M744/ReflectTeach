@@ -20,6 +20,7 @@
 
 ReflectTeach is a digital toolkit designed to support teachers in reflecting on their teaching practices, receiving constructive feedback and planning meaningful improvements. It promotes reflective practice, self-assessment and continuous professional growth across different stages of a teacher's professional journey.
 
+“A work in progress towards strengthening reflective teaching practice.”
 ---
 
 ## 🔷  Objectives
@@ -54,25 +55,6 @@ Teachers across different stages of their professional journey, including pre-se
 
 The project follows a continuous reflective teaching cycle:
 
-<table>
-<tr>
-<td align="center" bgcolor="#EAF2F8"><strong>TEACH</strong></td>
-<td align="center">→</td>
-<td align="center" bgcolor="#DDEBF7"><strong>REFLECT</strong></td>
-<td align="center">→</td>
-<td align="center" bgcolor="#E2F0D9"><strong>RECEIVE FEEDBACK</strong></td>
-</tr>
-<tr>
-<td colspan="5" align="center"><strong>↓</strong></td>
-</tr>
-<tr>
-<td align="center" bgcolor="#FCE4D6"><strong>IMPROVE</strong></td>
-<td align="center">←</td>
-<td align="center" bgcolor="#FFF2CC"><strong>PLAN</strong></td>
-<td align="center">←</td>
-<td align="center"> </td>
-</tr>
-</table>
+Teach → Reflect → Receive Feedback → Plan → Improve → Teach Again
 
 
-“A work in progress towards strengthening reflective teaching practice.”
