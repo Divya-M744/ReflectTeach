@@ -1,4 +1,5 @@
  ReflectTeach: Constructive Feedback and Reflective Practice
+ 
 
 <table>
 <tr>
@@ -15,11 +16,14 @@
 </table>
 
 
-🔷 About 
+
+🔷 About
 
 ReflectTeach is a digital toolkit designed to support teachers in reflecting on their teaching practices, receiving constructive feedback and planning meaningful improvements. It promotes reflective practice, self-assessment and continuous professional growth across different stages of a teacher's professional journey.
 
+
 “A work in progress towards strengthening reflective teaching practice.”
+
 
 
  🔷  Objectives
