@@ -16,13 +16,13 @@
 
 ---
 
-## 🔷 About the Project
+## 🔷 About 
 
 ReflectTeach is a digital toolkit designed to support teachers in reflecting on their teaching practices, receiving constructive feedback and planning meaningful improvements. It promotes reflective practice, self-assessment and continuous professional growth across different stages of a teacher's professional journey.
 
 ---
 
-## 🔷 Project Objectives
+## 🔷  Objectives
 
 - Encourage purposeful reflection on teaching experiences.
 - Promote constructive, specific and improvement-oriented feedback.
@@ -76,29 +76,10 @@ The project follows a continuous reflective teaching cycle:
 
 **Teach → Reflect → Receive Feedback → Plan → Improve → Teach Again**
 
----
-
-## 🔷 Project Status
-
-🚧 **Currently under development**
-
-The initial version aims to develop a simple, user-friendly prototype for structured reflection and constructive feedback.
-
----
-
-## 🔷 Future Scope
-
-- AI-assisted reflective analysis.
-- Personalised feedback suggestions.
-- Reflection progress tracking.
-- Additional tools for professional development and mentoring.
-
----
-
 ## 🔷 Purpose
 
 ReflectTeach aims to strengthen reflective practice by helping teachers transform feedback and teaching experiences into meaningful actions for improvement.
 
 ---
 
-*Developed as a capstone project.*
+“A work in progress towards strengthening reflective teaching practice.”
